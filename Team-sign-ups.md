@@ -2,7 +2,7 @@
 
 | Team  No.   | Partner 1   | Partner 2   | Critiques   | And also critiques   |
 | ----------- | ----------- | ----------- | ----------- | -------------------- |
-| [Team 1]    |             |             | Team 2      | Team  5              |
+| [Team 1]    |  Sarah      | Hayden      | Team 2      | Team  5              |
 | [Team 2]    |             |             | Team 3      | Team  6              |
 | [Team 3]    |             |             | Team 4      | Team  7              |
 | [Team 4]    |             |             | Team 5      | Team  8              |
@@ -24,7 +24,6 @@
   - Christine
   - Ellen
   - Emily
-  - Hayden
   - Jean
   - Johnathan
   - Matt
@@ -33,7 +32,6 @@
   - Nathan
   - Nick
   - Paul
-  - Sarah
   - Sisi
   - Tyler
 
