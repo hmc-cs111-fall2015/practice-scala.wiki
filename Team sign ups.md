@@ -3,7 +3,7 @@
 | Team  No.   | Partner 1   | Partner 2   | Critiques   | And also critiques   |
 | ----------- | ----------- | ----------- | ----------- | -------------------- |
 | [Team 1]    |  Sarah      | Hayden      | Team 2      | Team  5              |
-| [Team 2]    |             |             | Team 3      | Team  6              |
+| [Team 2]    |  Sisi       | Jean        | Team 3      | Team  6              |
 | [Team 3]    |             |             | Team 4      | Team  7              |
 | [Team 4]    |             |             | Team 5      | Team  8              |
 | [Team 5]    |             |             | Team 6      | Team  9              |
@@ -24,7 +24,6 @@
   - Christine
   - Ellen
   - Emily
-  - Jean
   - Johnathan
   - Matt
   - Mauricio
@@ -32,7 +31,6 @@
   - Nathan
   - Nick
   - Paul
-  - Sisi
   - Tyler
 
 [Team 1]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-1
