@@ -5,7 +5,7 @@
 | [Team 1]    |  Sarah      | Hayden      | Team 2      | Team  5              |
 | [Team 2]    |  Sisi       | Jean        | Team 3      | Team  6              |
 | [Team 3]    |  Emily      | Michael     | Team 4      | Team  7              |
-| [Team 4]    |             |             | Team 5      | Team  8              |
+| [Team 4]    |  Nick       | Christine   | Team 5      | Team  8              |
 | [Team 5]    |             |             | Team 6      | Team  9              |
 | [Team 6]    |             |             | Team 7      | Team  10             |
 | [Team 7]    |             |             | Team 8      | Team  11             |
