@@ -6,7 +6,7 @@
 | [Team 2]    |  Sisi       | Jean        | Team 3      | Team  6              |
 | [Team 3]    |  Emily      | Michael     | Team 4      | Team  7              |
 | [Team 4]    |  Nick       | Christine   | Team 5      | Team  8              |
-| [Team 5]    |             |             | Team 6      | Team  9              |
+| [Team 5]    |  Chloé      | Matt        | Team 6      | Team  9              |
 | [Team 6]    |             |             | Team 7      | Team  10             |
 | [Team 7]    |             |             | Team 8      | Team  11             |
 | [Team 8]    |             |             | Team 9      | Team  1              |
@@ -20,10 +20,8 @@
   - Alex
   - Andrew
   - Ari
-  - Chloé
   - Ellen
   - Johnathan
-  - Matt
   - Mauricio
   - Nathan
   - Paul
