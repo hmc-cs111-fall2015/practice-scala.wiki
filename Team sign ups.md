@@ -8,7 +8,7 @@
 | **Team 4**  | Nick        | Christine   | Team 5      | Team  8              |
 | **Team 5**  | Chloé       | Matt        | Team 6      | Team  9              |
 | **Team 6**  | Mauricio    | Ellen       | Team 7      | Team  10             |
-| **Team 7**  |             |             | Team 8      | Team  11             |
+| **Team 7**  | Johnathan   | Andrew      | Team 8      | Team  11             |
 | **Team 8**  |             |             | Team 9      | Team  1              |
 | **Team 9**  |             |             | Team 10     | Team  2              |
 | **Team 10** |             |             | Team 11     | Team  3              |
@@ -18,9 +18,7 @@
 
   - Alejandro
   - Alex
-  - Andrew
   - Ari
-  - Johnathan
   - Nathan
   - Paul
   - Tyler
