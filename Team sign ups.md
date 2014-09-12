@@ -14,7 +14,7 @@
 | [Team 10]   |             |             | Team 11     | Team  3              |
 | [Team 11]   | Philip      | N/A         | Team 1      | Team   4             |
 
-*Erase you're name from this list, once you've found a partner*
+*Erase your name from this list, once you've found a partner*
 
   - Alejandro
   - Alex
