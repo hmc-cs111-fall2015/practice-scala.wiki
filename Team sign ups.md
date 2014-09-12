@@ -21,13 +21,11 @@
   - Andrew
   - Ari
   - Chloé
-  - Christine
   - Ellen
   - Johnathan
   - Matt
   - Mauricio
   - Nathan
-  - Nick
   - Paul
   - Tyler
 
