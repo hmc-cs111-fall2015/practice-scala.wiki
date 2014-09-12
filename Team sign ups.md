@@ -20,7 +20,6 @@
   - Alex
   - Andrew
   - Ari
-  - Ellen
   - Johnathan
   - Nathan
   - Paul
