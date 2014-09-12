@@ -22,7 +22,6 @@
   - Ari
   - Ellen
   - Johnathan
-  - Mauricio
   - Nathan
   - Paul
   - Tyler
