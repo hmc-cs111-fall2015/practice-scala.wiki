@@ -2,17 +2,17 @@
 
 | Team  No.   | Partner 1   | Partner 2   | Critiques   | And also critiques   |
 | ----------- | ----------- | ----------- | ----------- | -------------------- |
-| [Team 1]    |  Sarah      | Hayden      | Team 2      | Team  5              |
-| [Team 2]    |  Sisi       | Jean        | Team 3      | Team  6              |
-| [Team 3]    |  Emily      | Michael     | Team 4      | Team  7              |
-| [Team 4]    |  Nick       | Christine   | Team 5      | Team  8              |
-| [Team 5]    |  Chloé      | Matt        | Team 6      | Team  9              |
-| [Team 6]    |             |             | Team 7      | Team  10             |
-| [Team 7]    |             |             | Team 8      | Team  11             |
-| [Team 8]    |             |             | Team 9      | Team  1              |
-| [Team 9]    |             |             | Team 10     | Team  2              |
-| [Team 10]   |             |             | Team 11     | Team  3              |
-| [Team 11]   | Philip      | N/A         | Team 1      | Team   4             |
+| Team 1      | Sarah       | Hayden      | Team 2      | Team  5              |
+| Team 2      | Sisi        | Jean        | Team 3      | Team  6              |
+| Team 3      | Emily       | Michael     | Team 4      | Team  7              |
+| Team 4      | Nick        | Christine   | Team 5      | Team  8              |
+| Team 5      | Chloé       | Matt        | Team 6      | Team  9              |
+| Team 6      |             |             | Team 7      | Team  10             |
+| Team 7      |             |             | Team 8      | Team  11             |
+| Team 8      |             |             | Team 9      | Team  1              |
+| Team 9      |             |             | Team 10     | Team  2              |
+| Team 10     |             |             | Team 11     | Team  3              |
+| Team 11     | Philip      | N/A         | Team 1      | Team   4             |
 
 *Erase your name from this list, once you've found a partner*
 
@@ -26,15 +26,3 @@
   - Nathan
   - Paul
   - Tyler
-
-[Team 1]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-1
-[Team 2]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-2
-[Team 3]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-3
-[Team 4]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-4
-[Team 5]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-5
-[Team 6]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-6
-[Team 7]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-7
-[Team 8]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-8
-[Team 9]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-9
-[Team 10]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-10
-[Team 11]: https://github.com/orgs/hmc-cs111-fall2014/teams/scala-team-11
