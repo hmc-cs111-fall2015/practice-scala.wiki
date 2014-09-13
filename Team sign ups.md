@@ -10,13 +10,11 @@
 | **Team 6**  | Mauricio    | Ellen       | Team 7      | Team  10             |
 | **Team 7**  | Johnathan   | Andrew      | Team 8      | Team  11             |
 | **Team 8**  | Ari         | Tyler       | Team 9      | Team  1              |
-| **Team 9**  |             |             | Team 10     | Team  2              |
+| **Team 9**  | Alex        | Nathan      | Team 10     | Team  2              |
 | **Team 10** |             |             | Team 11     | Team  3              |
 | **Team 11** | Philip      | N/A         | Team 1      | Team   4             |
 
 *Erase your name from this list, once you've found a partner*
 
   - Alejandro
-  - Alex
-  - Nathan
   - Paul
